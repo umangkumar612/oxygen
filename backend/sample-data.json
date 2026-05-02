@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "email": "admin@eprs.local",
+      "password": "Password123!",
+      "role": "ADMIN"
+    },
+    {
+      "email": "provider@eprs.local",
+      "password": "Password123!",
+      "role": "PROVIDER_ORG"
+    },
+    {
+      "email": "medic@eprs.local",
+      "password": "Password123!",
+      "role": "MEDICAL_PERSONNEL"
+    }
+  ],
+  "organizations": [
+    "Northwind EMS",
+    "SouthCare Ambulance"
+  ],
+  "forms": [
+    "Incident Reporting",
+    "Medication Logs"
+  ]
+}
